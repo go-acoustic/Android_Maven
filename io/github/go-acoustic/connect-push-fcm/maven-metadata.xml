@@ -3,9 +3,8 @@
   <groupId>io.github.go-acoustic</groupId>
   <artifactId>connect-push-fcm</artifactId>
   <versioning>
-    <latest>11.2.10-beta</latest>
+    <latest>11.2.11-beta</latest>
     <versions>
-      <version>11.2.1-beta</version>
       <version>11.2.2-beta</version>
       <version>11.2.3-beta</version>
       <version>11.2.4-beta</version>
@@ -15,7 +14,8 @@
       <version>11.2.8-beta</version>
       <version>11.2.9-beta</version>
       <version>11.2.10-beta</version>
+      <version>11.2.11-beta</version>
     </versions>
-    <lastUpdated>20261207144922</lastUpdated>
+    <lastUpdated>20261208103441</lastUpdated>
   </versioning>
 </metadata>

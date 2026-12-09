@@ -3,9 +3,8 @@
   <groupId>io.github.go-acoustic</groupId>
   <artifactId>connect-push-hms</artifactId>
   <versioning>
-    <latest>11.2.14-beta</latest>
+    <latest>11.2.15-beta</latest>
     <versions>
-      <version>11.2.5-beta</version>
       <version>11.2.6-beta</version>
       <version>11.2.7-beta</version>
       <version>11.2.8-beta</version>
@@ -15,7 +14,8 @@
       <version>11.2.12-beta</version>
       <version>11.2.13-beta</version>
       <version>11.2.14-beta</version>
+      <version>11.2.15-beta</version>
     </versions>
-    <lastUpdated>20261209114638</lastUpdated>
+    <lastUpdated>20261209134401</lastUpdated>
   </versioning>
 </metadata>

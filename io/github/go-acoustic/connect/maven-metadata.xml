@@ -3,13 +3,12 @@
   <groupId>io.github.go-acoustic</groupId>
   <artifactId>connect</artifactId>
   <versioning>
-    <latest>11.2.18-beta</latest>
+    <latest>11.2.19-beta</latest>
     <release>10.4.65</release>
     <versions>
       <version>10.4.63</version>
       <version>10.4.64</version>
       <version>10.4.65</version>
-      <version>11.2.9-beta</version>
       <version>11.2.10-beta</version>
       <version>11.2.11-beta</version>
       <version>11.2.12-beta</version>
@@ -19,7 +18,8 @@
       <version>11.2.16-beta</version>
       <version>11.2.17-beta</version>
       <version>11.2.18-beta</version>
+      <version>11.2.19-beta</version>
     </versions>
-    <lastUpdated>20261216122715</lastUpdated>
+    <lastUpdated>20261217121443</lastUpdated>
   </versioning>
 </metadata>

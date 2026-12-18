@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <groupId>io.github.go-acoustic</groupId>
+  <artifactId>connect-core</artifactId>
+  <versioning>
+    <latest>11.2.21-beta</latest>
+    <versions>
+      <version>11.2.21-beta</version>
+    </versions>
+    <lastUpdated>20261218102023</lastUpdated>
+  </versioning>
+</metadata>
